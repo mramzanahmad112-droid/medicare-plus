@@ -1,0 +1,6 @@
+{
+  "name": "MediCare Plus",
+  "description": "Modern Medical Store, Healthcare E-Commerce & Pharmacy Admin Portal — Your Health, Our Priority.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
